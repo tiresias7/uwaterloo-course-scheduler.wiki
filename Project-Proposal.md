@@ -1,38 +1,48 @@
 # Project Plans
 
 ## Goals
-- Describe the problem your project aims to solve in 1-2 sentences.
+The goal of the project is to create a course planning application that utilizes the Uwaterloo Open API. This application will retrieve time-related course information to help generate feasible course schedules. Users will be able to see a workable course schedule by providing the course they are going to take.
 
 ## Resources
-- Explain how your project is staffed and any constraints on people's time and availability.
+- **Staff**: The staff of the project consists of four full-stack developers: Alex, Eddy, Jason, and Ryan. All staff share similar roles and responsibilities. It is possible that staff will work on various components of the project.
+- **Constraints**: No noticeable constraints were identified at the planning stage. All staff members are available for at least 3 hours a week.
 
 ## Risks
-- Identify potential project risks and provide a plan for mitigating each risk.
+1. **Technical Challenges**: Developers may encounter technical issues while developing features/business logic due to unfamiliarity with the tool stack used. A possible solution may be allowing developers to focus on one component/area each so that they will have a more in-depth understanding of the tools and be able to resolve issues.
+2. **Rate-Limit Issues**: Since the project is utilizing the Uwaterloo Open API, there is a risk of rate-limiting issues. A possible solution is to reach out to course staff to obtain a better authorization key.
 
 ## Milestones
-- List your project's sprints and deadlines.
-- Provide a high-level plan for each sprint.
+1. **Business Layer (TBD)**
+2. **Database Layer and Persistence Layer (TBD)**
+3. **Presentation Layer (TBD)**
+4. **Extra Features (TBD)**
 
 # Requirements
 
 ## Problem
-- Summarize your project idea in one or two sentences.
-- Describe the problem you are solving.
+Currently, there isn't a tool for students at the University of Waterloo to manage and pre-plan their course schedules. Every semester, students need to manually keep track of available course time slots and manage them if they are unsatisfied with the given course slots, which is often the case.
 
 ## Users
-- Identify the specific group of users interested in your project.
-- Include role-based or goal-based personas.
-- Summarize feedback from at least 2 people in that group.
+The targeted users are all students at the University of Waterloo, especially those who frequently need to change courses. 
+
+- **Persona**: Here is the Persona of the target users (You can provide a detailed persona here).
+- **Feedback**: Users not only want to see feasible course schedules but also expect the application to generate the most suitable time schedule based on their input. Suggested features include options to choose consecutive courses and time periods for breaks, such as lunch breaks.
 
 ## Functional Requirements
-- List your top requirements and critical features.
-- Provide a link to your GitLab issues list (Product Backlog) that includes these features.
-- Update as needed after user interviews.
+- [Requirement 1](Link)
+- [Requirement 2](Link)
+- [Requirement 3](Link)
+- ... (List your functional requirements and link to relevant issues in the GitLab Issues List.)
 
 # Design
 
 ## System Diagram
-- Include a link to an image of a box-and-lines diagram illustrating your application's architecture.
+[Link to System Diagram Image](dummy.png)
 
 ## Non-Functional Requirements
-- List any non-functional requirements related to performance or other system qualities if applicable to your project.
+If applicable to your project, list any non-functional requirements related to system performance or other factors.
+
+- Performance
+- Security
+- Scalability
+- ... (Add any non-functional requirements here.)
