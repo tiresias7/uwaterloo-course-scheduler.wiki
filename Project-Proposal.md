@@ -13,10 +13,10 @@ The goal of the project is to create a course planning application that utilizes
 3. **Changes in UW OpenAPI**: OpenAPI stops sharing professor and location information of class due to the triple stabbing in the university, there may be a risk of not able to obtain needed information for a course planner. A possible solution is to find other resources of course information and seek help from instructors. 
 
 ## Milestones
-1. **[Milestone1](https://git.uwaterloo.ca/q258wu/pplegend-project/-/milestones/1#tab-issues)**
-2. **[Milestone2](https://git.uwaterloo.ca/q258wu/pplegend-project/-/milestones/2#tab-issues)**
-3. **[Milestone3](https://git.uwaterloo.ca/q258wu/pplegend-project/-/milestones/3#tab-issues)**
-4. **[Milestone4](https://git.uwaterloo.ca/q258wu/pplegend-project/-/milestones/4#tab-issues)**
+1. **[Basic logic and UI of the project](https://git.uwaterloo.ca/q258wu/pplegend-project/-/milestones/1#tab-issues)**
+2. **[Enriched UI and database component](https://git.uwaterloo.ca/q258wu/pplegend-project/-/milestones/2#tab-issues)**
+3. **[Advanced algorithm for course selection including preference selection](https://git.uwaterloo.ca/q258wu/pplegend-project/-/milestones/3#tab-issues)**
+4. **[Testing, refactoring and adding extra features](https://git.uwaterloo.ca/q258wu/pplegend-project/-/milestones/4#tab-issues)**
 
 # Requirements
 
