@@ -28,8 +28,8 @@ The targeted users are all students at the University of Waterloo, especially th
 
 - **Persona**: Students at the University of Waterloo who face the cumbersome task of crafting their course schedules based on personal preferences once they've selected their courses. This process includes repeatedly checking instructor details, class locations, and session times on platforms like UW Flow and Quest. This project aims to help students who find this process unappealing and to provide a personalised course schedule for them. 
 - **Feedback**: 
-- - Users not only want to see feasible course schedules but also expect the application to generate the most suitable time schedule based on their input. Suggested features include options to choose consecutive courses and time periods for breaks, such as lunch breaks.
-- - Users want to share their course schedules easily with their friends to find common sessions so that they can go to lectures and discuss course contents together. 
+-- Users not only want to see feasible course schedules but also expect the application to generate the most suitable time schedule based on their input. Suggested features include options to choose consecutive courses and time periods for breaks, such as lunch breaks.
+-- Users want to share their course schedules easily with their friends to find common sessions so that they can go to lectures and discuss course contents together. 
 
 ## Functional Requirements
 - [Implement basic scheduler algorithm](https://git.uwaterloo.ca/q258wu/pplegend-project/-/issues/4)
