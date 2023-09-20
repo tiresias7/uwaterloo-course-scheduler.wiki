@@ -24,7 +24,7 @@ The goal of the project is to create a course planning application that utilizes
 Currently, there isn't a tool for students at the University of Waterloo to manage and pre-plan their course schedules. Every semester, students need to manually keep track of available course time slots and manage them if they are unsatisfied with the given course slots, which is often the case.
 
 ## Users
-The targeted users are all students at the University of Waterloo, especially those who frequently need to change courses. 
+The targeted users are all students at the University of Waterloo, especially those who frequently need to change courses in the course add/drop period.
 
 - **Persona**: Here is the Persona of the target users (You can provide a detailed persona here).
 - **Feedback**: Users not only want to see feasible course schedules but also expect the application to generate the most suitable time schedule based on their input. Suggested features include options to choose consecutive courses and time periods for breaks, such as lunch breaks.
