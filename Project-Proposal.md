@@ -41,8 +41,8 @@ The targeted users are all students at the University of Waterloo, especially th
 [System Diagram](https://git.uwaterloo.ca/q258wu/pplegend-project/-/raw/main/SystemDesign)
 
 ## Non-Functional Requirements
--**Performance**: Making sure the system responds quickly, especially when generating course schedules.
--**Security**: Protecting important login information needed to get course data.
+- **Performance**: Making sure the system responds quickly, especially when generating course schedules.
+- **Security**: Protecting important login information needed to get course data.
 -**Authorization**: Setting up controls for who can access the system, possibly using Quest login for this purpose.
--**Flexibility**: Designing the system so it's easy to add new features.
--**Availability**: Ensuring the system is always ready to help users, especially if we switch to web services later on.
+- **Flexibility**: Designing the system so it's easy to add new features.
+- **Availability**: Ensuring the system is always ready to help users, especially if we switch to web services later on.
