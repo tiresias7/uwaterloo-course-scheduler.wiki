@@ -14,7 +14,7 @@ The goal of the project is to create a course planning application that utilizes
 
 ## Milestones
 1. **[Basic logic and UI of the project](https://git.uwaterloo.ca/q258wu/pplegend-project/-/milestones/1#tab-issues)**
-2. **[Enriched UI and database component](https://git.uwaterloo.ca/q258wu/pplegend-project/-/milestones/2#tab-issues)**
+2. **[Enriched UI and database components](https://git.uwaterloo.ca/q258wu/pplegend-project/-/milestones/2#tab-issues)**
 3. **[Advanced algorithm for course selection including preference selection](https://git.uwaterloo.ca/q258wu/pplegend-project/-/milestones/3#tab-issues)**
 4. **[Testing, refactoring and adding extra features](https://git.uwaterloo.ca/q258wu/pplegend-project/-/milestones/4#tab-issues)**
 
