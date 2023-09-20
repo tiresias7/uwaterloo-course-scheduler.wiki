@@ -32,13 +32,13 @@ The targeted users are all students at the University of Waterloo, especially th
 - Users want to share their course schedules easily with their friends to find common sessions so that they can go to lectures and discuss course contents together. 
 
 ## Functional Requirements
-- [Create application interface of the schedule](https://git.uwaterloo.ca/q258wu/pplegend-project/-/issues/9)
 - [Implement basic scheduler algorithm](https://git.uwaterloo.ca/q258wu/pplegend-project/-/issues/4)
-- [Implement user login/logout](https://git.uwaterloo.ca/q258wu/pplegend-project/-/issues/11)
-- [Enable viewing, sharing and exporting schedule](https://git.uwaterloo.ca/q258wu/pplegend-project/-/issues/7)
+- [Create application interface of the schedule](https://git.uwaterloo.ca/q258wu/pplegend-project/-/issues/9)
+- [Implement database](https://git.uwaterloo.ca/q258wu/pplegend-project/-/issues/6)
 - [Implement APIs for data retrieving](https://git.uwaterloo.ca/q258wu/pplegend-project/-/issues/5)
 - [Create preference selecting functionality](https://git.uwaterloo.ca/q258wu/pplegend-project/-/issues/10)
-- [Implement database](https://git.uwaterloo.ca/q258wu/pplegend-project/-/issues/6)
+- [Implement user login/logout](https://git.uwaterloo.ca/q258wu/pplegend-project/-/issues/11)
+- [Enable viewing, sharing, and exporting schedule](https://git.uwaterloo.ca/q258wu/pplegend-project/-/issues/7)
 
 # Design
 
