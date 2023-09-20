@@ -10,10 +10,10 @@ The goal of the project is to create a course planning application that utilizes
 ## Risks
 1. **Technical Challenges**: Developers may encounter technical issues while developing features/business logic due to unfamiliarity with the tool stack used. A possible solution may be allowing developers to focus on one component/area each so that they will have a more in-depth understanding of the tools and be able to resolve issues.
 2. **Rate-Limit Issues**: Since the project is utilizing the Uwaterloo Open API, there is a risk of rate-limiting issues. A possible solution is to reach out to course staff to obtain a better authorization key.
-3. **New policy of sharing course information**: UWFlow stops sharing professor and location information of class due to the triple stabbing in the university, there may be a risk of not able to obtain needed information for a course planner. A possible solution is to find multiple resources of course information and seek help from instructors. 
+3. **New policy of sharing course information**: UW Flow stops sharing professor and location information of class due to the triple stabbing in the university, there may be a risk of not able to obtain needed information for a course planner. A possible solution is to find multiple resources of course information and seek help from instructors. 
 
 ## Milestones
-1. **Business Layer (TBD)**
+1. **Business Layer**
 2. **Database Layer and Persistence Layer (TBD)**
 3. **Presentation Layer (TBD)**
 4. **Extra Features (TBD)**
@@ -26,7 +26,7 @@ Currently, there isn't a tool for students at the University of Waterloo to mana
 ## Users
 The targeted users are all students at the University of Waterloo, especially those who frequently need to change courses in the course add/drop period.
 
-- **Persona**: Here is the Persona of the target users (You can provide a detailed persona here).
+- **Persona**: University of Waterloo students face the cumbersome task of crafting their course schedules based on personal preferences once they've selected their courses. This process entails repeatedly checking instructor details, class locations, and session times on platforms like UW Flow and Quest. 
 - **Feedback**: Users not only want to see feasible course schedules but also expect the application to generate the most suitable time schedule based on their input. Suggested features include options to choose consecutive courses and time periods for breaks, such as lunch breaks.
 
 ## Functional Requirements
