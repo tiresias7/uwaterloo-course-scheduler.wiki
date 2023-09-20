@@ -38,7 +38,7 @@ The targeted users are all students at the University of Waterloo, especially th
 # Design
 
 ## System Diagram
-[Link to System Diagram Image](dummy.png)
+[System Diagram](https://git.uwaterloo.ca/q258wu/pplegend-project/-/raw/main/SystemDesign)
 
 ## Non-Functional Requirements
 If applicable to your project, list any non-functional requirements related to system performance or other factors.
