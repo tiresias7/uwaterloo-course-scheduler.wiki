@@ -26,7 +26,7 @@ Currently, there isn't a tool for students at the University of Waterloo to mana
 ## Users
 The targeted users are all students at the University of Waterloo, especially those who frequently need to change courses in the course add/drop period.
 
-- **Persona**: University of Waterloo students face the cumbersome task of crafting their course schedules based on personal preferences once they've selected their courses. This process entails repeatedly checking instructor details, class locations, and session times on platforms like UW Flow and Quest. 
+- **Persona**: Students at the University of Waterloo who face the cumbersome task of crafting their course schedules based on personal preferences once they've selected their courses. This process includes repeatedly checking instructor details, class locations, and session times on platforms like UW Flow and Quest. This project aims to help students who find this process unappealing and to provide a personalised course schedule for them. 
 - **Feedback**: Users not only want to see feasible course schedules but also expect the application to generate the most suitable time schedule based on their input. Suggested features include options to choose consecutive courses and time periods for breaks, such as lunch breaks.
 
 ## Functional Requirements
