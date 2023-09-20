@@ -10,7 +10,7 @@ The goal of the project is to create a course planning application that utilizes
 ## Risks
 1. **Technical Challenges**: Developers may encounter technical issues while developing features/business logic due to unfamiliarity with the tool stack used. A possible solution may be allowing developers to focus on one component/area each so that they will have a more in-depth understanding of the tools and be able to resolve issues.
 2. **Rate-Limit Issues**: Since the project is utilizing the Uwaterloo Open API, there is a risk of rate-limiting issues. A possible solution is to reach out to course staff to obtain a better authorization key.
-3. **Changes in UW OpenAPI**: OpenAPI stops sharing professor and location information of class, there may be a risk of not being able to obtain the needed information for a course planner. A possible solution is to use the location and instructor information on Quest, note that this would require the user to be authenticated.
+3. **Changes in UW OpenAPI**: OpenAPI stops sharing professor and location information of class, there may be a risk of not being able to obtain the needed information for a course planner. A possible solution is to use the location and instructor information on Quest, note that this would require the user to be authenticated by Quest.
 
 ## Milestones
 1. **[Basic logic and UI of the project](https://git.uwaterloo.ca/q258wu/pplegend-project/-/milestones/1#tab-issues)**
