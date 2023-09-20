@@ -43,7 +43,7 @@ The targeted users are all students at the University of Waterloo, especially th
 # Design
 
 ## System Diagram
-[System Diagram](https://git.uwaterloo.ca/q258wu/pplegend-project/-/raw/main/SystemDesign)
+[System Diagram](`System_Design.jpeg`)
 
 ## Non-Functional Requirements
 - **Performance**: Making sure the system responds quickly, especially when generating course schedules.
