@@ -18,4 +18,4 @@ Date:  Oct 4, 2024			Team:  217
 - Alex/Eddy: Design and implement course planner UI layout.
 
 ## Actions
-1. Start working after this meeting and the next meeting is on Oct 6 after class to solve any problems met in the work. 
+- Start working after this meeting and the next meeting is on Oct 6 after class to solve any problems met in the work. 
