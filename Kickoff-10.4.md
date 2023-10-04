@@ -1,21 +1,21 @@
-#CS 346: Meeting Minutes		
+# CS 346: Meeting Minutes		
 Date:  Oct 4, 2024			Team:  217
 
 Present: Alex,Ryan,Jason,Eddy
 Absent: None	
 
-##Agenda
+## Agenda
 Discussed what to design and implement in Sprint1.
 Assigned tasks and issues to everyone in the team based on the plan.
 
-##Notes
+## Notes
 Need to take inspiration from templates of course planner UI. (Apple style)
 Need to have further discussion on how to utilize fields in data. 
 
-##Decisions
+## Decisions
 Decided to implement basic structure and functionality of the project including data input/output, algorithm for course scheduling and user interface layout. 
 Ryan/Jason: Implement database and design the algorithm used in user preference filter.
 Alex/Eddy: Design and implement course planner UI layout.
 
-##Actions
+## Actions
 Start working after this meeting and the next meeting is on Oct 6 after class to solve any problems met in the work. 
