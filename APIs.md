@@ -2,7 +2,7 @@
 
 ## Schedule
 
-- Get schedules: list[str](hard course), list[str](soft course), int(num of course), list[json](hard preferences), list[json](soft preferences), int(num of schedules) -> list[json, list[enum[status], list[enum[status]](list of schedules, satisfiability of hard and soft preferences)
+- Get schedules: list[str] (hard course), list[str] (soft course), int(num of course), list[json] (hard preferences), list[json] (soft preferences), int(num of schedules) -> list[json, list[enum[status], list[enum[status]] (list of schedules, satisfiability of hard and soft preferences)
 
 ## Friends
 
