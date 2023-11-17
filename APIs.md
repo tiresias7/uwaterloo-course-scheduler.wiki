@@ -15,8 +15,8 @@
 
 ## Sign in/up
 
-- Sign up: name, email, pwd -> enum[status], uid, cookie
-- Sign in: email, pwd -> enum[status], uid, cookie
+- Sign up: name, email, pwd -> enum[status], (uid, name), cookie
+- Sign in: email, pwd -> enum[status], (uid, name), cookie
 - Log out: uid -> enum[status]
 
 ## Profile
