@@ -43,6 +43,8 @@ Our target users are the students of the University of Waterloo, specifically th
 ### Best Practices and Keeping Communication Clear
 
 - We skipped formal code reviews, trusting each other's expertise since we were mostly handling different parts of the project. But we didn't skimp on documentation and comments. This was crucial for understanding the code better and made discussing APIs and logic a lot easier.
+- We made sure to accompany our code with thorough some documentation and comments. This was incredibly helpful for using APIs and understanding the logic behind the code, making future corrections and discussions much smoother.
+- In one of our sprint meetings, we compiled comprehensive API documentation. This was a game-changer for front-end and back-end coordination, allowing us to work efficiently even before the APIs were fully implemented. Knowing what code to expect and what functions to implement made the whole process smoother and more intuitive.
 
 ### Reflections: What Worked and What We Learned
 
