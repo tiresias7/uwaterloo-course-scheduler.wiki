@@ -1,4 +1,4 @@
-# Introducing ω! 
+# Introducing ω
 
 ## The Ultimate Solution for Seamless Course Scheduling and Enhanced Academic Experiences
 
