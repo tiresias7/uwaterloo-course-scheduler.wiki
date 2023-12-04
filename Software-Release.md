@@ -16,4 +16,4 @@
 ### User-Friendly Interface: 
 Navigate through the app effortlessly with a sleek and intuitive design. Enjoy a smooth experience from sign-up to schedule sharing.
 
-Transform your academic life at UWaterloo with ω! 
+Let's transform your academic life at UWaterloo with ω! 
