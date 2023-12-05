@@ -1,5 +1,7 @@
 ## Architectural Style
 
+[System design diagram](https://git.uwaterloo.ca/q258wu/pplegend-project/-/blob/336f4cafcf4537c51e80882971c9ecde10b795df/System_Design.jpeg)
+
 - Our architectural style involves separation of concerns and communication between different parts of the system. Our Layered Architecture consists of all the four layers mentioned in class: Presentation, Business, Persistence, and Database.
 
 ## Design Patterns Used
