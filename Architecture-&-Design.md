@@ -1,3 +1,7 @@
+### Architectural Style
+
+- Our architectural style involves separation of concerns and communication between different parts of the system. Our Layered Architecture consists of all the four layers mentioned in class: Presentation, Business, Persistence, and Database.
+
 ### Design Patterns Used
 
 - **Factory Method for Preferences**:
@@ -14,10 +18,6 @@
 - **Command Pattern in Networking**:
   - Utilized in the networking service to handle requests.
   - Request parameters are treated as objects, allowing for efficient management and execution of network operations.
-
-### Architectural Style
-
-- Our architectural style involves separation of concerns and communication between different parts of the system. Our Layered Architecture consists of all the four layers mentioned in class: Presentation, Business, Persistence, and Database.
 
 ### Data Flow
 
