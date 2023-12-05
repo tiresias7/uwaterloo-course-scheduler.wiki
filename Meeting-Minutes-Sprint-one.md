@@ -29,7 +29,7 @@
 1. Walk through previous decisions and refine the details including the actual ideal implementation of the code.
 2. Discuss how to handle the authentification issue when retrieving instructor/location information.
 		
-## Date:  Oct 11, 2024			Team:  217
+## Date:  Oct 18, 2024			Team:  217
 
 - Present: Alex, Ryan, Jason, Eddy
 - Absent: None	
