@@ -7,7 +7,7 @@ The client desktop application follows platform conventions.
 
 ## Web service
 - [APIs](https://git.uwaterloo.ca/q258wu/pplegend-project/-/wikis/APIs)
-- say something
+- docker, google cloud, say something
 
 ## Database
 say something about sql
