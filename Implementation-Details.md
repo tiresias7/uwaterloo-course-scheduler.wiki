@@ -20,7 +20,8 @@ The client desktop application follows platform conventions.
 
 ## Web service
 - [APIs](https://git.uwaterloo.ca/q258wu/pplegend-project/-/wikis/APIs)
-- docker, google cloud, say something
+- Leveraging Google Cloud Database to minimize setup overhead and computational demands on user devices, paving the way for seamless integration with mobile platforms.
+- Utilizing Google Cloud Services to handle HTTPS requests, streamlining operations and enhancing responsiveness for the same purpose.
 
 ## Database
 say something about sql
