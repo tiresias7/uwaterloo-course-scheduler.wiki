@@ -1,5 +1,5 @@
 # CS 346: Meeting Minutes Sprint Four
-## Date: Nov 21, 2024            Team: 217
+## Date: Nov 22, 2024            Team: 217
 
 - Present: Alex, Ryan, Jason, Eddy
 - Absent: None
@@ -10,7 +10,7 @@
  * Apply heuristic ordering for section selection.
  * Discussed potential modifications to enhance data retrieval and storage.
 
-## Date: Nov 23, 2024            Team: 217
+## Date: Nov 24, 2024            Team: 217
 
 - Present: Alex, Ryan, Jason, Eddy
 - Absent: None
@@ -22,7 +22,7 @@
  * Cease searching if hard preferences are not met or if no better schedule can be derived.
 
  
-## Date: Nov 28, 2024            Team: 217
+## Date: Nov 29, 2024            Team: 217
 
 - Present: Alex, Ryan, Jason, Eddy
 - Absent: None
