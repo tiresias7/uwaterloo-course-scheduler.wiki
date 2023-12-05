@@ -1,5 +1,5 @@
 # CS 346: Meeting Minutes
-## Date: Oct 18, 2024            Team: 217
+## Date: Oct 25, 2024            Team: 217
 
 - Present: Alex, Ryan, Jason, Eddy
 - Absent: None
@@ -21,7 +21,7 @@
 - Alex, Eddy: Frontend
 - Ryan, Jason: Backend
 
-## Date: Oct 20, 2024            Team: 217
+## Date: Oct 27, 2024            Team: 217
 
 - Present: Alex, Ryan, Jason, Eddy
 - Absent: None
@@ -40,7 +40,7 @@
 - Alex, Eddy: Frontend
 - Ryan, Jason: Backend
 
-## Date: Oct 25, 2024            Team: 217
+## Date: Nov 1, 2024            Team: 217
 
 - Present: Alex, Ryan, Jason, Eddy
 - Absent: None
