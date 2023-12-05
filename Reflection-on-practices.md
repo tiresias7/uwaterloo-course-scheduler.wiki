@@ -26,7 +26,3 @@
 
 - Looking back, flexibility in how we worked, the early use of unit testing, and being realistic about resources stand out as our biggest takeaways.
 - We learned a lot about adapting to each other's styles, the importance of not overloading sprints, and really thinking through the complexities of new features.
-
-### Future areas for improvement
-
-- Add an administrative mode: Professors can add and delete courses and sections directly from the app so that our target users can be extended to both instructors and students. Our app will be more interactive and comprehensive in the aspects of not only course scheduling but also course management. This modification can also helps commercialise our app. 
