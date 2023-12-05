@@ -29,7 +29,7 @@ If you encounter any issues or have questions, please feel free to contact us fo
 7. If you are satisfied with the current schedule, save and display it in your profile. You friends will be able to see it!
 8. Add friends by entering their UIDs. Your UID can be found at the top of your profile.
 9. Accept or decline invitations.
-10. Click on "View Schedule" to see your friends' schedules. You can modify your own to match with them!
+10. Click on "View Schedule" to see your friends' schedules. You can modify your own to match with theirs!
 
 ## Contact
 
