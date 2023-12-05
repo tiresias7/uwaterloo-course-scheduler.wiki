@@ -1,5 +1,5 @@
 # CS 346: Meeting Minutes		
-Date:  Oct 4, 2024			Team:  217
+## Date:  Oct 4, 2024			Team:  217
 
 - Present: Alex, Ryan, Jason, Eddy
 - Absent: None	
@@ -19,10 +19,8 @@ Date:  Oct 4, 2024			Team:  217
 
 ## Actions
 - Start working after this meeting and the next meeting is on Oct 6 after class to solve any problems met in the work. 
-
-
-# CS 346: Meeting Minutes		
-Date:  Oct 13, 2024			Team:  217
+		
+## Date:  Oct 13, 2024			Team:  217
 
 - Present: Alex, Ryan, Jason, Eddy
 - Absent: None	
@@ -30,10 +28,8 @@ Date:  Oct 13, 2024			Team:  217
 ## Agenda
 1. Walk through previous decisions and refine the details including the actual ideal implementation of the code.
 2. Discuss how to handle the authentification issue when retrieving instructor/location information.
-
-
-# CS 346: Meeting Minutes		
-Date:  Oct 18, 2024			Team:  217
+		
+## Date:  Oct 18, 2024			Team:  217
 
 - Present: Alex, Ryan, Jason, Eddy
 - Absent: None	
