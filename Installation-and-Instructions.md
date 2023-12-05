@@ -25,7 +25,7 @@ If you encounter any issues or have questions, please feel free to contact us fo
 3. Set preferences for each course, required or optional.
 4. Choose the number of courses you want to take for the current term. This will be the number of courses included in the schedule.
 5. Add preferences. You can add and remove your preferences at any time. 
-6. Generate your schedule.
+6. Generate your schedule (online courses with no specific timing is not displayed).
 7. If you are satisfied with the current schedule, save and display it in your profile. You friends will be able to see it!
 7. Go to My Profile
 8. Add friends by entering their UIDs. Your UID can be found at the top of your profile.
