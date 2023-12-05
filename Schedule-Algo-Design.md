@@ -32,3 +32,9 @@ Advanced Algorithm with Heuristics and Coroutines
        - Order potential combinations by descending score for earlier discovery of higher-scoring schedules.
        - Cease searching if hard preferences are not met or if no better schedule can be derived.
 4. Output: The highest-scoring, preference-aligned schedule.
+
+
+On the same set of some intensive input, here are the performances:
+1. Naive: 300s+
+2. Enhanced: ~25s
+3. Advanced: ~2s
