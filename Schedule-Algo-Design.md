@@ -27,7 +27,6 @@ Advanced Algorithm with Heuristics and Coroutines
    - Systematically enumerate course combinations, employing coroutines for efficient processing.
    - Conduct a detailed search through potential schedules:
      - Apply heuristic ordering for section selection.
-     - Use coroutines for lower-depth searching and standard methods for deeper levels.
      - Utilize advanced pruning strategies:
        - Continuously evaluate schedules, even if incomplete.
        - Order potential combinations by descending score for earlier discovery of higher-scoring schedules.
