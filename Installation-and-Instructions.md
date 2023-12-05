@@ -1,6 +1,6 @@
-# Installation Instructions:
+# How to Install:
 
-### Latest Release: 
+### Latest Release:
 
 ### Release 1.0.0:
 
@@ -18,7 +18,10 @@ For additional information on installation, troubleshooting, and usage instructi
 
 If you encounter any issues or have questions, please feel free to contact us for support.
 
-# Past Releases:
+# How to Use:
+...
+
+## Archived Releases:
 
 This page provides access to the different releases of our project, each corresponding to a completed sprint. Each release includes release notes and installers for various platforms.
 
