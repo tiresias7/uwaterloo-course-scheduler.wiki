@@ -20,13 +20,14 @@ If you encounter any issues or have questions, please feel free to contact us fo
 
 # How to Use:
 1. Sign in by your email and password. If you do not have an account, then sign up first. 
-2. Go to scheduler by clicking on "Begin Scheduling".
+2. Go to Scheduler by clicking on "Begin Scheduling".
 3. Choose all the courses you are considering to take. You can choose more than 7 courses!
 3. Set preferences for each course, required or optional.
 4. Choose the number of courses you want to take for the current term. This will be the number of courses included in the schedule.
 5. Add preferences. You can add and remove your preferences at any time. 
 6. Generate your schedule.
 7. If you are satisfied with the current schedule, save and display it in your profile. You friends will be able to see it!
+7. Go to My Profile
 8. Add friends by entering their UIDs. Your UID can be found at the top of your profile.
 9. Accept or decline invitations.
 10. Click on "View Schedule" to see your friends' schedules. You can modify your own to match with theirs!
