@@ -32,7 +32,6 @@ The access to the database is achieved using HTTPS requests, and the implementat
 - Approve friend requests: It allows a user to approve friend requests from others.
 - Deny friend requests: It allows a user to deny friend requests from others
 - Delete friend relation: This function supports the deletion of friend relations between users, with database operations managed to ensure consistency.
-
 - Query sections by faculty ID: The function queries the database for class sections based on faculty and course ID.
 - Query all classes: Users can query the database for a list of all available classes.
 - Sign up/in users: Users can sign in/up using their email and password, with the function handling the authentication process.
