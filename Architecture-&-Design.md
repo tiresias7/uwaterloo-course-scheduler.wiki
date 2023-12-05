@@ -1,8 +1,8 @@
-### Architectural Style
+## Architectural Style
 
 - Our architectural style involves separation of concerns and communication between different parts of the system. Our Layered Architecture consists of all the four layers mentioned in class: Presentation, Business, Persistence, and Database.
 
-### Design Patterns Used
+## Design Patterns Used
 
 - **Factory Method for Preferences**:
   - Facilitates handling various types of preferences.
@@ -19,17 +19,7 @@
   - Utilized in the networking service to handle requests.
   - Request parameters are treated as objects, allowing for efficient management and execution of network operations.
 
-### Data Flow
-
-- A typical data flow example in our application:
-  - **User Interaction**: The user selects a course in the frontend.
-  - **Request to Server**: The frontend sends a request to the server with the selected course details.
-  - **Server Processing**: The server parses the course code and category, then sends a request to the database.
-  - **Database Fetching**: After fetching data from the database, the response is sent back not directly to the frontend but stored in the cache.
-  - **Server Response**: The server sends a response to the frontend, indicating that the request has been processed.
-  - **Cache Storage**: The data fetched from the database is stored in the cache.
-  - **Algorithm Processing**: When the user triggers an action like generating a schedule, the backend algorithm accesses this data from the cache.
-  - **Final Display**: The algorithm calculates and sends the result back to the frontend, where it undergoes data conversion and is finally displayed to the user.
+## Strategies
 
 ### Modularization
 
