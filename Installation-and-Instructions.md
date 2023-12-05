@@ -19,7 +19,7 @@ If you encounter any issues or have questions, please feel free to contact us fo
 [Archived Releases](https://git.uwaterloo.ca/q258wu/pplegend-project/-/wikis/Archived-Releases)
 
 # How to Use:
-1. Sign in by your email and password. If you do not have an account, then first sign up. 
+1. Sign in by your email and password. If you do not have an account, then sign up first. 
 2. Go to scheduler by clicking on "Begin Scheduling".
 3. Choose all the courses you are considering to take. You can choose more than 7 courses!
 3. Set preferences for each course, required or optional.
