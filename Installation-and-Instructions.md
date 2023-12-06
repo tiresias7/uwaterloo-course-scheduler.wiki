@@ -2,7 +2,7 @@
 
 ### Latest Release 1.0.0:
 
-- [Windows Installer]()
+- [Windows Installer](https://git.uwaterloo.ca/q258wu/pplegend-project/-/blob/fa6329aa2e65bc392189c3f42dd1ff16ed72bc12/releases/1.0.0/course-scheduler-1.0.0.msi)
 - [MacOS Installer]()
 
 1. Download the installer for your platform from the links above.
