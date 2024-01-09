@@ -1,5 +1,5 @@
-#### [Requirements](https://git.uwaterloo.ca/q258wu/pplegend-project/-/wikis/Requirements)
+#### [Requirements](https://github.com/tiresias7/uwaterloo-course-scheduler/wiki/Requirements)
 
-#### [Architecture & Design](https://git.uwaterloo.ca/q258wu/pplegend-project/-/wikis/Architecture-&-Design)
+#### [Architecture & Design](https://github.com/tiresias7/uwaterloo-course-scheduler/wiki/Architecture-&-Design)
 
-#### [Reflection](https://git.uwaterloo.ca/q258wu/pplegend-project/-/wikis/Reflection)
+#### [Reflection](https://github.com/tiresias7/uwaterloo-course-scheduler/wiki/Reflection)

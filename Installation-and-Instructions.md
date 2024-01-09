@@ -16,7 +16,7 @@ For additional information on installation, troubleshooting, and usage instructi
 
 If you encounter any issues or have questions, please feel free to contact us for support.
 
-[Archived Releases](https://git.uwaterloo.ca/q258wu/pplegend-project/-/wikis/Archived-Releases)
+[Archived Releases](https://github.com/tiresias7/uwaterloo-course-scheduler/wiki/Archived-Releases)
 
 # How to Use:
 1. Sign in by your email and password. If you do not have an account, then sign up first. 
