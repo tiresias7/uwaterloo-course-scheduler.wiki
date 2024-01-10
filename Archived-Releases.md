@@ -15,14 +15,14 @@ This page provides access to the different releases of our project, each corresp
 
 * Added basic course scheduling logic in the business layer for conflict resolution.
 
-* Retrieved basic course infomation from UW Open API.
+* Retrieved basic course information from UW Open API.
 
-* Retrieved and parsed course location and professor infomation from Quest.
+* Retrieved and parsed course location and professor information from Quest.
 
 #### Installers
 
-- [Windows Installer](https://git.uwaterloo.ca/q258wu/pplegend-project/-/raw/main/releases/0.1.0/course-scheduler-0.1.0.msi)
-- [MacOS Installer](https://git.uwaterloo.ca/q258wu/pplegend-project/-/raw/main/releases/0.1.0/course-scheduler-0.1.0.msi?ref_type=heads)
+- [Windows Installer](https://github.com/tiresias7/uwaterloo-course-scheduler/releases/download/v0.1.0/course-scheduler-0.1.0.msi)
+- [MacOS Installer](https://github.com/tiresias7/uwaterloo-course-scheduler/releases/download/v0.1.0/course-scheduler-0.1.0.dmg)
 
 **Note:** Make sure to choose the installer corresponding to your platform.
 
@@ -49,8 +49,8 @@ This page provides access to the different releases of our project, each corresp
 
 #### Installers
 
-- [Windows Installer](https://git.uwaterloo.ca/q258wu/pplegend-project/-/raw/main/releases/0.2.0/course-scheduler-0.2.0.msi)
-- [MacOS Installer](https://git.uwaterloo.ca/q258wu/pplegend-project/-/raw/main/releases/0.2.0/course-scheduler-0.2.0.msi?ref_type=heads)
+- [Windows Installer](https://github.com/tiresias7/uwaterloo-course-scheduler/releases/download/v0.2.0/course-scheduler-0.2.0.msi)
+- [MacOS Installer](https://github.com/tiresias7/uwaterloo-course-scheduler/releases/download/v0.2.0/course-scheduler-0.2.0.dmg)
 
 ### Release 0.3.0 (Nov 16, 2023)
 
@@ -73,8 +73,8 @@ This page provides access to the different releases of our project, each corresp
 
 #### Installers
 
-- [Windows Installer](https://git.uwaterloo.ca/q258wu/pplegend-project/-/raw/main/releases/0.3.0/course-scheduler-0.3.0.msi)
-- [MacOS Installer](https://git.uwaterloo.ca/q258wu/pplegend-project/-/raw/main/releases/0.3.0/course-scheduler-0.3.0.dmg?ref_type=heads)
+- [Windows Installer](https://github.com/tiresias7/uwaterloo-course-scheduler/releases/download/v0.3.0/course-scheduler-0.3.0.msi)
+- [MacOS Installer](https://github.com/tiresias7/uwaterloo-course-scheduler/releases/download/v0.3.0/course-scheduler-0.3.0.dmg)
 
 ### Release 0.4.0 (Dec 1, 2023)
 
@@ -99,7 +99,7 @@ This page provides access to the different releases of our project, each corresp
 
 #### Installers
 
-- [Windows Installer](https://git.uwaterloo.ca/q258wu/pplegend-project/-/raw/main/releases/0.4.0/course-scheduler-0.4.0.msi)
-- [MacOS Installer](https://git.uwaterloo.ca/q258wu/pplegend-project/-/raw/main/releases/0.4.0/course-scheduler-0.4.0.dmg?ref_type=heads)
+- [Windows Installer](https://github.com/tiresias7/uwaterloo-course-scheduler/releases/download/v0.4.0/course-scheduler-0.4.0.msi)
+- [MacOS Installer](https://github.com/tiresias7/uwaterloo-course-scheduler/releases/download/v0.4.0/course-scheduler-0.4.0.dmg)
 
 Stay tuned for our next release, which will include exciting new features and improvements.
